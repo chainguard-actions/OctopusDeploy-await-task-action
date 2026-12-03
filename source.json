@@ -1,6 +1,16 @@
 {
   "owner": "OctopusDeploy",
   "repo": "await-task-action",
-  "version": "",
-  "url": "https://github.com/OctopusDeploy/await-task-action"
+  "version": "v4.0.8",
+  "commit_sha": "0bf56b4d4a37755dd1d8642682481004e4a09c04",
+  "url": "https://github.com/OctopusDeploy/await-task-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/OctopusDeploy/await-task-action/v4.0.8/sha256-85ef72aade1b5ae08956c259b1fd2d907ea20f2d630bc628029c578a9b295a91.tar.gz",
+    "sha256": "85ef72aade1b5ae08956c259b1fd2d907ea20f2d630bc628029c578a9b295a91",
+    "size_bytes": 401974
+  }
 }
